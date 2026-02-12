@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-01-25T14:24:42.615098",
+  "performance_data": {
+    "hotpotqa": {
+      "n_examples": 1000,
+      "avg_nodes_per_example": 42,
+      "avg_time_per_example": 2.38,
+      "avg_retrieved": 34.26,
+      "recall": 0.5573,
+      "precision": 0.0461,
+      "f1": 0.0828
+    },
+    "wikiquote": {
+      "n_examples": 500,
+      "avg_nodes_per_example": 548,
+      "avg_time_per_example": null,
+      "avg_retrieved": 528,
+      "recall": 0.5172,
+      "precision": 0.9099,
+      "f1": 0.6595
+    }
+  },
+  "scalability_analysis": [
+    {
+      "Graph Size (nodes)": 10,
+      "Estimated Time (s)": 0.615,
+      "Encoding Time (s)": 0.6,
+      "Retrieval Time (s)": 0.015,
+      "Complexity": "O(n)",
+      "Memory (MB)": 0.0003814697265625,
+      "Practical": "Yes"
+    },
+    {
+      "Graph Size (nodes)": 25,
+      "Estimated Time (s)": 1.9125,
+      "Encoding Time (s)": 1.875,
+      "Retrieval Time (s)": 0.0375,
+      "Complexity": "O(n)",
+      "Memory (MB)": 0.002384185791015625,
+      "Practical": "Yes"
+    },
+    {
+      "Graph Size (nodes)": 50,
+      "Estimated Time (s)": 5.075,
+      "Encoding Time (s)": 5.0,
+      "Retrieval Time (s)": 0.075,
+      "Complexity": "O(n)",
+      "Memory (MB)": 0.0095367431640625,
+      "Practical": "Yes"
+    },
+    {
+      "Graph Size (nodes)": 100,
+      "Estimated Time (s)": 15.15,
+      "Encoding Time (s)": 15.0,
+      "Retrieval Time (s)": 0.15,
+      "Complexity": "O(n)",
+      "Memory (MB)": 0.03814697265625,
+      "Practical": "No"
+    },
+    {
+      "Graph Size (nodes)": 200,
+      "Estimated Time (s)": 50.3,
+      "Encoding Time (s)": 50.0,
+      "Retrieval Time (s)": 0.3,
+      "Complexity": "O(n\u00b2)",
+      "Memory (MB)": 0.152587890625,
+      "Practical": "No"
+    },
+    {
+      "Graph Size (nodes)": 500,
+      "Estimated Time (s)": 275.75,
+      "Encoding Time (s)": 275.0,
+      "Retrieval Time (s)": 0.75,
+      "Complexity": "O(n\u00b2)",
+      "Memory (MB)": 0.95367431640625,
+      "Practical": "No"
+    },
+    {
+      "Graph Size (nodes)": 1000,
+      "Estimated Time (s)": 1051.5,
+      "Encoding Time (s)": 1050.0,
+      "Retrieval Time (s)": 1.5,
+      "Complexity": "O(n\u00b2)",
+      "Memory (MB)": 3.814697265625,
+      "Practical": "No"
+    },
+    {
+      "Graph Size (nodes)": 2000,
+      "Estimated Time (s)": 4103.0,
+      "Encoding Time (s)": 4100.0,
+      "Retrieval Time (s)": 3.0,
+      "Complexity": "O(n\u00b2)",
+      "Memory (MB)": 15.2587890625,
+      "Practical": "No"
+    },
+    {
+      "Graph Size (nodes)": 5000,
+      "Estimated Time (s)": 25257.5,
+      "Encoding Time (s)": 25250.0,
+      "Retrieval Time (s)": 7.5,
+      "Complexity": "O(n\u00b2)",
+      "Memory (MB)": 95.367431640625,
+      "Practical": "No"
+    }
+  ],
+  "rag_comparison": [
+    {
+      "Graph Size": 10,
+      "Our System (s)": 0.615,
+      "RAG Baseline (s)": 0.01,
+      "Speedup Ratio": 61.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 25,
+      "Our System (s)": 1.9125,
+      "RAG Baseline (s)": 0.025,
+      "Speedup Ratio": 76.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 50,
+      "Our System (s)": 5.075,
+      "RAG Baseline (s)": 0.05,
+      "Speedup Ratio": 101.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 100,
+      "Our System (s)": 15.15,
+      "RAG Baseline (s)": 0.1,
+      "Speedup Ratio": 151.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 200,
+      "Our System (s)": 50.3,
+      "RAG Baseline (s)": 0.2,
+      "Speedup Ratio": 251.49999999999997,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 500,
+      "Our System (s)": 275.75,
+      "RAG Baseline (s)": 0.5,
+      "Speedup Ratio": 551.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 1000,
+      "Our System (s)": 1051.5,
+      "RAG Baseline (s)": 1.0,
+      "Speedup Ratio": 1051.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 2000,
+      "Our System (s)": 4103.0,
+      "RAG Baseline (s)": 2.0,
+      "Speedup Ratio": 2051.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    },
+    {
+      "Graph Size": 5000,
+      "Our System (s)": 25257.5,
+      "RAG Baseline (s)": 5.0,
+      "Speedup Ratio": 5051.5,
+      "Our Complexity": "O(n\u00b2)",
+      "RAG Complexity": "O(n)"
+    }
+  ],
+  "computational_cost": {
+    "per_example": {
+      "graph_encoding": 1.4993999999999998,
+      "hopfield_retrieval": 0.8805999999999999,
+      "total": 2.38
+    },
+    "total": {
+      "total_time_seconds": 2380.0,
+      "total_time_minutes": 39.666666666666664,
+      "total_time_hours": 0.6611111111111111
+    },
+    "memory": {
+      "weight_matrix_mb": 0.0067291259765625,
+      "embeddings_mb": 0.123046875,
+      "total_mb": 0.1297760009765625
+    },
+    "bottleneck": "Graph encoding (BERT embeddings + matrix construction)"
+  },
+  "recommendations": {
+    "small_graphs": "Our system is competitive (< 50 nodes)",
+    "medium_graphs": "Our system is acceptable (50-200 nodes)",
+    "large_graphs": "Our system becomes slow (> 200 nodes)",
+    "very_large_graphs": "Our system is impractical (> 500 nodes)",
+    "optimization_needed": [
+      "Use sparse matrices for large graphs",
+      "Implement approximate graph encoding",
+      "Cache embeddings more aggressively",
+      "Use batch processing for multiple queries"
+    ]
+  }
+}

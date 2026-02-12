@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data and cache
+data/
+cache/
+models/
+results/
+*.json
+*.pkl
+*.pickle
+*.h5
+*.ckpt
+
+# Checkpoints
+*_checkpoint_*.json
+wikiquote_checkpoint_*.json
+hotpotqa_checkpoint_*.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Large model files (if any)
+*.bin
+*.safetensors
+
+# Keep important JSON files (results summaries)
+!baseline_comparison_report.json
+!scalability_analysis_report.json
