@@ -12,7 +12,7 @@ When you run the evaluation, results are saved in **multiple formats**:
 - **Purpose**: For programmatic analysis, plotting, further processing
 
 #### B. **Markdown Files** (Human-Readable)
-- **Location**: `./results/FINAL_COMPARISON_RESULTS.md`
+- **Location**: `./results/CANONICAL_RESULTS.md`
 - **Format**: Formatted tables and summaries
 - **Purpose**: Easy reading, documentation, paper inclusion
 
@@ -280,7 +280,7 @@ RAG Baselines:
   - Complete metrics and detailed results
 
 ### Previous Results:
-- `./results/FINAL_COMPARISON_RESULTS.md` - Human-readable summary
+- `./results/CANONICAL_RESULTS.md` - Human-readable summary
 - `./results/hopfield_vs_rag_comparison/` - Organized comparison files
 - `./results/multi_hop_comparison.json` - Multi-hop specific results
 

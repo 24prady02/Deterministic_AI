@@ -40,7 +40,8 @@ ENV/
 data/
 cache/
 models/
-results/
+results/**
+!results/CANONICAL_RESULTS.md
 *.json
 *.pkl
 *.pickle

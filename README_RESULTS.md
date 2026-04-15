@@ -1,17 +1,19 @@
 # Results Organization Guide
 
-## Output Folder Structure
+## Where to read results
 
-All comparison results are organized in: `results/hopfield_vs_rag_comparison/`
+**Human-readable summary:** `results/CANONICAL_RESULTS.md` (tables + scope notes).
+
+**Machine-readable records:** JSON files in `results/` (see `CANONICAL_RESULTS.md` for which file backs each table).
+
+Optional layout from `run_full_comparison.py` may still create:
 
 ```
 results/hopfield_vs_rag_comparison/
 ├── json_results/
-│   └── comparison_results_alpha_0.9.json    # Full detailed results (JSON)
+│   └── comparison_results_alpha_0.9.json
 ├── tables/
-│   └── comparison_table.md                   # Markdown comparison table
 └── summaries/
-    └── executive_summary.md                  # Quick summary
 ```
 
 ## How to Run Full Comparison

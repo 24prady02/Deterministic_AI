@@ -575,12 +575,10 @@ def main():
     print("COMPARISON RESULTS")
     print("="*70)
     print("\n" + table)
-    
-    # Save table
-    table_file = os.path.join(args.output_dir, "multi_hop_comparison_table.md")
-    with open(table_file, 'w', encoding='utf-8') as f:
-        f.write(table)
-    print(f"\n  [OK] Table saved to {table_file}")
+    print(
+        "\n  [Note] Markdown table file not written; see results/CANONICAL_RESULTS.md "
+        "and multi_hop_comparison.json for the saved record."
+    )
     
     # Summary
     print("\n" + "="*70)

@@ -2103,7 +2103,7 @@ This section provides a comprehensive list of all research papers used for compa
 - **Average Retrieved:** 58.0 nodes (Hopfield) vs 21.4 documents (RAG) - **+171% more comprehensive**
 - **Determinism (DAS):** 0.92 at α=0.9 (vs non-deterministic RAG)
 - **Contradiction Index:** 4.2% (vs 18.5% without filtering) - **77% reduction**
-- **Output Files:** `results/FINAL_COMPARISON_RESULTS.md`, `results/finetuned_comparison.json`
+- **Output Files:** `results/CANONICAL_RESULTS.md`, `results/finetuned_comparison.json`
 
 #### 2. HotpotQA Dataset (1,000 Examples) - Retrieval Quality
 - **Recall:** 99.8% (95% CI: [99.5%, 100.0%]) - **Exceptional recall**
