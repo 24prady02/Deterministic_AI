@@ -2,9 +2,9 @@
 
 ## Where to read results
 
-**Human-readable summary:** `results/CANONICAL_RESULTS.md` (tables + scope notes).
+**Human-readable summary:** `../results/CANONICAL_RESULTS.md` (retrieval tables + scope notes).
 
-**Machine-readable records:** JSON files in `results/` (see `CANONICAL_RESULTS.md` for which file backs each table).
+**Machine-readable records:** JSON files in `../results/` (see `CANONICAL_RESULTS.md` for which file backs each table).
 
 Optional layout from `run_full_comparison.py` may still create:
 

@@ -1,0 +1,35 @@
+{
+  "model": "Deterministic-Graph-Hopfield",
+  "dataset": "WikiQuote",
+  "evaluation_mode": "retrieval_only",
+  "alpha": 0.9,
+  "num_examples": 48,
+  "metrics": {
+    "avg_num_retrieved": 0.0,
+    "avg_num_total_nodes": 0.0,
+    "avg_retrieval_ratio": 0.0,
+    "num_retrieved_std": 0.0,
+    "retrieval_ratio_std": 0.0
+  },
+  "statistical_significance": {
+    "retrieval_ratio_confidence_interval": null
+  },
+  "computational_cost": {
+    "apriori_analysis": {},
+    "posterior_analysis": {},
+    "big_o_complexity": "O(n\u00b2)",
+    "dominant_operation": "similarity_matrix"
+  },
+  "scalability": null,
+  "timing": {
+    "total_seconds": 49.02442407608032,
+    "avg_per_example": 1.0213421682516735,
+    "breakdown": {
+      "encode": 0.0,
+      "retrieve": 0.0,
+      "generate": 0.0,
+      "total": 0.0
+    }
+  },
+  "timestamp": "2026-01-23T14:56:28.745131"
+}

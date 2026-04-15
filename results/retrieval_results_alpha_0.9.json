@@ -1,0 +1,4825 @@
+{
+  "total_examples": 200,
+  "hopfield": {
+    "precision": 0.2055822419189493,
+    "recall": 0.9983333333333333,
+    "f1": 0.2371417296439883,
+    "precision_std": 0.3604176306378933,
+    "recall_std": 0.02351122663277648,
+    "f1_std": 0.34812238262042444,
+    "multi_hop_success_rate": 1.0,
+    "avg_retrieved": 42.53
+  },
+  "multi_hop": {
+    "count": 200,
+    "recall": 0.9983333333333333,
+    "f1": 0.2371417296439883
+  },
+  "single_hop": {
+    "count": 0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "detailed_results": [
+    {
+      "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.023809523809523808,
+        "recall": 1.0,
+        "f1": 0.046511627906976744,
+        "supporting_facts_precision": 0.023809523809523808,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.044444444444444446,
+        "num_retrieved": 42,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 5,
+      "hopfield": {
+        "precision": 0.041666666666666664,
+        "recall": 1.0,
+        "f1": 0.07999999999999999,
+        "supporting_facts_precision": 0.041666666666666664,
+        "supporting_facts_recall": 0.4,
+        "supporting_facts_f1": 0.07547169811320754,
+        "num_retrieved": 48,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 48,
+          "filtered_count": 48,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.07142857142857142,
+        "recall": 1.0,
+        "f1": 0.13333333333333333,
+        "supporting_facts_precision": 0.07142857142857142,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.13333333333333333,
+        "num_retrieved": 28,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 28,
+          "filtered_count": 28,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.019230769230769232,
+        "recall": 1.0,
+        "f1": 0.03773584905660378,
+        "supporting_facts_precision": 0.019230769230769232,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.037037037037037035,
+        "num_retrieved": 52,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "2014 S/S is the debut album of a South Korean boy group that was formed by who?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 50,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0196078431372549,
+        "recall": 1.0,
+        "f1": 0.038461538461538464,
+        "supporting_facts_precision": 0.0196078431372549,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03773584905660377,
+        "num_retrieved": 51,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 51,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.012987012987012988,
+        "recall": 1.0,
+        "f1": 0.025641025641025647,
+        "supporting_facts_precision": 0.012987012987012988,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.025316455696202535,
+        "num_retrieved": 77,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 78,
+          "filtered_count": 77,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who is older, Annie Morton or Terry Richardson?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.047619047619047616,
+        "recall": 1.0,
+        "f1": 0.0909090909090909,
+        "supporting_facts_precision": 0.047619047619047616,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08888888888888889,
+        "num_retrieved": 42,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 43,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Local H and For Against both from the United States?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 57,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 59,
+          "filtered_count": 57,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.04081632653061224,
+        "recall": 1.0,
+        "f1": 0.07843137254901959,
+        "supporting_facts_precision": 0.04081632653061224,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.07692307692307691,
+        "num_retrieved": 49,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 49,
+          "filtered_count": 49,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and T\u00e9a Leoni?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.025,
+        "recall": 1.0,
+        "f1": 0.04878048780487806,
+        "supporting_facts_precision": 0.025,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.046511627906976744,
+        "num_retrieved": 40,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.022222222222222223,
+        "recall": 1.0,
+        "f1": 0.04347826086956522,
+        "supporting_facts_precision": 0.022222222222222223,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.04166666666666667,
+        "num_retrieved": 45,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Random House Tower and 888 7th Avenue both used for real estate?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.03076923076923077,
+        "recall": 1.0,
+        "f1": 0.059701492537313446,
+        "supporting_facts_precision": 0.03076923076923077,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.059701492537313446,
+        "num_retrieved": 65,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 65,
+          "filtered_count": 65,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.13043478260869565,
+        "recall": 1.0,
+        "f1": 0.23076923076923078,
+        "supporting_facts_precision": 0.13043478260869565,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.23076923076923078,
+        "num_retrieved": 23,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 24,
+          "filtered_count": 23,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Brown State Fishing Lake is in a country that has a population of how many inhabitants ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.014492753623188406,
+        "recall": 1.0,
+        "f1": 0.02857142857142857,
+        "supporting_facts_precision": 0.014492753623188406,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.028169014084507046,
+        "num_retrieved": 69,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 69,
+          "filtered_count": 69,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.044444444444444446,
+        "recall": 1.0,
+        "f1": 0.0851063829787234,
+        "supporting_facts_precision": 0.044444444444444446,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08333333333333334,
+        "num_retrieved": 45,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 40,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which writer was from England, Henry Roth or Robert Erskine Childers?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.029411764705882353,
+        "recall": 1.0,
+        "f1": 0.05714285714285715,
+        "supporting_facts_precision": 0.029411764705882353,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05555555555555555,
+        "num_retrieved": 34,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 42,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "This singer of A Rather Blustery Day also voiced what hedgehog?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.019230769230769232,
+        "recall": 1.0,
+        "f1": 0.03773584905660378,
+        "supporting_facts_precision": 0.019230769230769232,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.037037037037037035,
+        "num_retrieved": 52,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.07547169811320754,
+        "recall": 1.0,
+        "f1": 0.14035087719298245,
+        "supporting_facts_precision": 0.07547169811320754,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.14035087719298245,
+        "num_retrieved": 53,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 53,
+          "filtered_count": 53,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 32,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.058823529411764705,
+        "recall": 0.6666666666666666,
+        "f1": 0.10810810810810811,
+        "supporting_facts_precision": 0.058823529411764705,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.10810810810810811,
+        "num_retrieved": 34,
+        "num_gold": 3,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who was the writer of These Boots Are Made for Walkin' and who died in 2007?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02631578947368421,
+        "recall": 1.0,
+        "f1": 0.05128205128205127,
+        "supporting_facts_precision": 0.02631578947368421,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05,
+        "num_retrieved": 38,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The 2011\u201312 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.016129032258064516,
+        "recall": 1.0,
+        "f1": 0.031746031746031744,
+        "supporting_facts_precision": 0.016129032258064516,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03125,
+        "num_retrieved": 62,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 62,
+          "filtered_count": 62,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are both Dictyosperma, and Huernia described as a genus?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.16666666666666666,
+        "recall": 1.0,
+        "f1": 0.2857142857142857,
+        "supporting_facts_precision": 0.16666666666666666,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.25,
+        "num_retrieved": 6,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 6,
+          "expanded_count": 6,
+          "filtered_count": 6,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.09090909090909091,
+        "recall": 1.0,
+        "f1": 0.16666666666666669,
+        "supporting_facts_precision": 0.09090909090909091,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.16666666666666669,
+        "num_retrieved": 33,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name for the adventure in \"Tunnels and Trolls\", a game designed by Ken St. Andre?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.029411764705882353,
+        "recall": 1.0,
+        "f1": 0.05714285714285715,
+        "supporting_facts_precision": 0.029411764705882353,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05555555555555555,
+        "num_retrieved": 34,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was Poison's album \"Shut Up, Make Love\" released?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05405405405405405,
+        "num_retrieved": 35,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 43,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 43,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which  French ace pilot and adventurer fly L'Oiseau Blanc",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.07142857142857142,
+        "recall": 1.0,
+        "f1": 0.13333333333333333,
+        "supporting_facts_precision": 0.07142857142857142,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.13333333333333333,
+        "num_retrieved": 28,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 28,
+          "filtered_count": 28,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Freakonomics and In the Realm of the Hackers both American documentaries?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.04,
+        "recall": 1.0,
+        "f1": 0.07692307692307693,
+        "supporting_facts_precision": 0.04,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07692307692307693,
+        "num_retrieved": 50,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which band, Letters to Cleo or Screaming Trees, had more members?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.04878048780487805,
+        "recall": 1.0,
+        "f1": 0.09302325581395349,
+        "supporting_facts_precision": 0.04878048780487805,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.08888888888888888,
+        "num_retrieved": 41,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 41,
+          "filtered_count": 41,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.038461538461538464,
+        "recall": 1.0,
+        "f1": 0.07407407407407407,
+        "supporting_facts_precision": 0.038461538461538464,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07407407407407407,
+        "num_retrieved": 52,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.03225806451612903,
+        "recall": 1.0,
+        "f1": 0.0625,
+        "supporting_facts_precision": 0.03225806451612903,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06060606060606061,
+        "num_retrieved": 31,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.038461538461538464,
+        "recall": 1.0,
+        "f1": 0.07407407407407407,
+        "supporting_facts_precision": 0.038461538461538464,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.07142857142857144,
+        "num_retrieved": 26,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 26,
+          "filtered_count": 26,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05555555555555555,
+        "recall": 1.0,
+        "f1": 0.10526315789473684,
+        "supporting_facts_precision": 0.05555555555555555,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.10526315789473684,
+        "num_retrieved": 36,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 36,
+          "filtered_count": 36,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Ralph Hefferline was a psychology professor at a university that is located in what city?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.038461538461538464,
+        "recall": 1.0,
+        "f1": 0.07407407407407407,
+        "supporting_facts_precision": 0.038461538461538464,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.07272727272727274,
+        "num_retrieved": 52,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where is the company that Sachin Warrier worked for as a software engineer headquartered? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.020833333333333332,
+        "recall": 1.0,
+        "f1": 0.04081632653061225,
+        "supporting_facts_precision": 0.020833333333333332,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.039999999999999994,
+        "num_retrieved": 48,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 48,
+          "filtered_count": 48,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0125,
+        "recall": 1.0,
+        "f1": 0.02469135802469136,
+        "supporting_facts_precision": 0.0125,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.02439024390243903,
+        "num_retrieved": 80,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 80,
+          "filtered_count": 80,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0392156862745098,
+        "recall": 1.0,
+        "f1": 0.07547169811320754,
+        "supporting_facts_precision": 0.0392156862745098,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07547169811320754,
+        "num_retrieved": 51,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 51,
+          "filtered_count": 51,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.0547945205479452,
+        "num_retrieved": 70,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 70,
+          "filtered_count": 70,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.12903225806451613,
+        "recall": 1.0,
+        "f1": 0.2285714285714286,
+        "supporting_facts_precision": 0.12903225806451613,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.2285714285714286,
+        "num_retrieved": 31,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.03333333333333333,
+        "recall": 1.0,
+        "f1": 0.06451612903225806,
+        "supporting_facts_precision": 0.03333333333333333,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.06349206349206349,
+        "num_retrieved": 60,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 60,
+          "filtered_count": 60,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What type of forum did a former Soviet statesman initiate?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Ferocactus and Silene both types of plant?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 58,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 58,
+          "filtered_count": 58,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0425531914893617,
+        "recall": 1.0,
+        "f1": 0.08163265306122448,
+        "supporting_facts_precision": 0.0425531914893617,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.08163265306122448,
+        "num_retrieved": 47,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 47,
+          "filtered_count": 47,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 42,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In 1991 Euromarch\u00e9 was bought by a chain that operated how any hypermarkets at the end of 2016?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.04081632653061224,
+        "recall": 1.0,
+        "f1": 0.07843137254901959,
+        "supporting_facts_precision": 0.04081632653061224,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07843137254901959,
+        "num_retrieved": 49,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 49,
+          "filtered_count": 49,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What race track in the midwest hosts a 500 mile race eavery May?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 43,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 43,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In what city did the \"Prince of tenors\" star in a film based on an opera by Giacomo Puccini?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 36,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 36,
+          "filtered_count": 36,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.09523809523809523,
+        "recall": 1.0,
+        "f1": 0.17391304347826084,
+        "supporting_facts_precision": 0.09523809523809523,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.17391304347826084,
+        "num_retrieved": 42,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.043478260869565216,
+        "recall": 1.0,
+        "f1": 0.08333333333333333,
+        "supporting_facts_precision": 0.043478260869565216,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.08,
+        "num_retrieved": 46,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "D1NZ is a series based on what oversteering technique?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 40,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "who is younger Keith Bostic or Jerry Glanville ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.018867924528301886,
+        "recall": 1.0,
+        "f1": 0.037037037037037035,
+        "supporting_facts_precision": 0.018867924528301886,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03636363636363636,
+        "num_retrieved": 53,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 53,
+          "filtered_count": 53,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "According to the 2001 census, what was the population of the city in which Kirton End is located?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 46,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 47,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are both Cypress and Ajuga genera?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 31,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.03389830508474576,
+        "recall": 1.0,
+        "f1": 0.06557377049180328,
+        "supporting_facts_precision": 0.03389830508474576,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.06451612903225806,
+        "num_retrieved": 59,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 60,
+          "filtered_count": 59,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.02631578947368421,
+        "recall": 1.0,
+        "f1": 0.05128205128205127,
+        "supporting_facts_precision": 0.02631578947368421,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 38,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who was born earlier, Emma Bull or Virginia Woolf?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 39,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 33,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02631578947368421,
+        "recall": 1.0,
+        "f1": 0.05128205128205127,
+        "supporting_facts_precision": 0.02631578947368421,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05,
+        "num_retrieved": 38,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.047619047619047616,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 20,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 20,
+          "filtered_count": 20,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name of the singer who's song was released as the lead single from the album \"Confessions\", and that had popular song stuck behind for eight consecutive weeks?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.016666666666666666,
+        "recall": 1.0,
+        "f1": 0.03278688524590164,
+        "supporting_facts_precision": 0.016666666666666666,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03225806451612903,
+        "num_retrieved": 60,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 61,
+          "filtered_count": 60,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "who is the younger brother of The episode guest stars of The Hard Easy ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.020833333333333332,
+        "recall": 1.0,
+        "f1": 0.04081632653061225,
+        "supporting_facts_precision": 0.020833333333333332,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.039999999999999994,
+        "num_retrieved": 48,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 48,
+          "filtered_count": 48,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The 2017\u201318 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 29,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 30,
+          "filtered_count": 29,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.044444444444444446,
+        "recall": 1.0,
+        "f1": 0.0851063829787234,
+        "supporting_facts_precision": 0.044444444444444446,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.0851063829787234,
+        "num_retrieved": 45,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the inhabitant of the city where  122nd SS-Standarte was formed in2014",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.03225806451612903,
+        "recall": 1.0,
+        "f1": 0.0625,
+        "supporting_facts_precision": 0.03225806451612903,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06060606060606061,
+        "num_retrieved": 31,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "supporting_facts_precision": 0.05,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.09523809523809523,
+        "num_retrieved": 40,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What was the name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05263157894736842,
+        "recall": 1.0,
+        "f1": 0.1,
+        "supporting_facts_precision": 0.05263157894736842,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1,
+        "num_retrieved": 38,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.03571428571428571,
+        "recall": 1.0,
+        "f1": 0.0689655172413793,
+        "supporting_facts_precision": 0.03571428571428571,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.06451612903225806,
+        "num_retrieved": 28,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 28,
+          "filtered_count": 28,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.08,
+        "recall": 1.0,
+        "f1": 0.14814814814814814,
+        "supporting_facts_precision": 0.08,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.13793103448275865,
+        "num_retrieved": 25,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 25,
+          "filtered_count": 25,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05405405405405405,
+        "num_retrieved": 35,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.04081632653061224,
+        "recall": 1.0,
+        "f1": 0.07843137254901959,
+        "supporting_facts_precision": 0.04081632653061224,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.07692307692307691,
+        "num_retrieved": 49,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 49,
+          "filtered_count": 49,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What nationality were social anthropologists Alfred Gell and Edmund Leach?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.024390243902439025,
+        "recall": 1.0,
+        "f1": 0.047619047619047616,
+        "supporting_facts_precision": 0.024390243902439025,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.046511627906976744,
+        "num_retrieved": 41,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 41,
+          "filtered_count": 41,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In which year was the King who made the 1925 Birthday Honours born?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.030303030303030304,
+        "recall": 1.0,
+        "f1": 0.05882352941176471,
+        "supporting_facts_precision": 0.030303030303030304,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05714285714285715,
+        "num_retrieved": 33,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the county seat of the county where East Lempster, New Hampshire is located?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.022727272727272728,
+        "recall": 1.0,
+        "f1": 0.044444444444444446,
+        "supporting_facts_precision": 0.022727272727272728,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04347826086956522,
+        "num_retrieved": 44,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.044444444444444446,
+        "recall": 1.0,
+        "f1": 0.0851063829787234,
+        "supporting_facts_precision": 0.044444444444444446,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.0851063829787234,
+        "num_retrieved": 45,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.05660377358490566,
+        "recall": 1.0,
+        "f1": 0.10714285714285715,
+        "supporting_facts_precision": 0.05660377358490566,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.10714285714285715,
+        "num_retrieved": 53,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 53,
+          "filtered_count": 53,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05714285714285714,
+        "recall": 1.0,
+        "f1": 0.1081081081081081,
+        "supporting_facts_precision": 0.05714285714285714,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1081081081081081,
+        "num_retrieved": 35,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What was the name of a woman from the book titled \"Their Lives: The Women Targeted by the Clinton Machine \" and was also a former white house intern?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.06818181818181818,
+        "recall": 1.0,
+        "f1": 0.1276595744680851,
+        "supporting_facts_precision": 0.06818181818181818,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1276595744680851,
+        "num_retrieved": 44,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.023255813953488372,
+        "recall": 1.0,
+        "f1": 0.04545454545454545,
+        "supporting_facts_precision": 0.023255813953488372,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04444444444444444,
+        "num_retrieved": 43,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 43,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In what year was the novel that Louren\u00e7o Mutarelli based \"Nina\" on based first published?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 33,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where are Teide National Park and Garajonay National Park located?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1": 0.1111111111111111,
+        "supporting_facts_precision": 0.058823529411764705,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1111111111111111,
+        "num_retrieved": 34,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "How many copies of Roald Dahl's variation on a popular anecdote sold?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.037037037037037035,
+        "recall": 1.0,
+        "f1": 0.07142857142857142,
+        "supporting_facts_precision": 0.037037037037037035,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06896551724137931,
+        "num_retrieved": 27,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 27,
+          "filtered_count": 27,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What occupation do Chris Menges and Aram Avakian share?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.037037037037037035,
+        "recall": 1.0,
+        "f1": 0.07142857142857142,
+        "supporting_facts_precision": 0.037037037037037035,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06896551724137931,
+        "num_retrieved": 27,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 27,
+          "filtered_count": 27,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Andrew Jaspan was the co-founder of what not-for-profit media outlet?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0625,
+        "recall": 1.0,
+        "f1": 0.11764705882352941,
+        "supporting_facts_precision": 0.0625,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.11764705882352941,
+        "num_retrieved": 32,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which American film director hosted the 18th Independent Spirit Awards in 2002?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 32,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where does the hotel and casino located in which Bill Cosby's third album was recorded?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.08823529411764706,
+        "recall": 1.0,
+        "f1": 0.1621621621621622,
+        "supporting_facts_precision": 0.08823529411764706,
+        "supporting_facts_recall": 0.75,
+        "supporting_facts_f1": 0.15789473684210525,
+        "num_retrieved": 34,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Do the drinks Gibson and Zurracapote both contain gin?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05405405405405405,
+        "num_retrieved": 35,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.125,
+        "recall": 1.0,
+        "f1": 0.2222222222222222,
+        "supporting_facts_precision": 0.125,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.2222222222222222,
+        "num_retrieved": 32,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Tysons Galleria is located in what county?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05,
+        "recall": 1.0,
+        "f1": 0.09523809523809523,
+        "supporting_facts_precision": 0.05,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.09523809523809523,
+        "num_retrieved": 40,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Bordan Tkachuk was the CEO of a company that provides what sort of products?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0136986301369863,
+        "recall": 1.0,
+        "f1": 0.027027027027027025,
+        "supporting_facts_precision": 0.0136986301369863,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.02666666666666666,
+        "num_retrieved": 73,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 73,
+          "filtered_count": 73,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In which city is the ambassador of the Rabat-Sal\u00e9-K\u00e9nitra administrative region to China based?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.06451612903225806,
+        "recall": 1.0,
+        "f1": 0.12121212121212122,
+        "supporting_facts_precision": 0.06451612903225806,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.1176470588235294,
+        "num_retrieved": 31,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Yingkou and Fuding the same level of city?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 22,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 22,
+          "filtered_count": 22,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where did the descendants of the group of black Indians associated with the Seminole people settle?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.021739130434782608,
+        "recall": 1.0,
+        "f1": 0.042553191489361694,
+        "supporting_facts_precision": 0.021739130434782608,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.041666666666666664,
+        "num_retrieved": 46,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "David Huntsinger has worked with this gospel singer born in the month of July?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.022727272727272728,
+        "recall": 1.0,
+        "f1": 0.044444444444444446,
+        "supporting_facts_precision": 0.022727272727272728,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04347826086956522,
+        "num_retrieved": 44,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What year was the brother of this first round draft pick by the Washington Redskins drafted?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 73,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 74,
+          "filtered_count": 73,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where is the stadium at which 1964 Georgia Tech Yellow Jackets football team played their home game located? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02127659574468085,
+        "recall": 1.0,
+        "f1": 0.04166666666666667,
+        "supporting_facts_precision": 0.02127659574468085,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04081632653061224,
+        "num_retrieved": 47,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 47,
+          "filtered_count": 47,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Since 2 June 2017, The Leader of Fine Gael had been held by which Irish Fine Gael politician who has served as Taoiseach and Minister for Defence?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05405405405405405,
+        "num_retrieved": 35,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which American film actor and dancer starred in the 1945 film Johnny Angel?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.025,
+        "recall": 1.0,
+        "f1": 0.04878048780487806,
+        "supporting_facts_precision": 0.025,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.047619047619047616,
+        "num_retrieved": 40,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "hree Men on a Horse is a play by a playwright born in which year ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 45,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What type of activity does Owner earnings and Warren Buffett have in common?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.030303030303030304,
+        "recall": 1.0,
+        "f1": 0.05882352941176471,
+        "supporting_facts_precision": 0.030303030303030304,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05714285714285715,
+        "num_retrieved": 33,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.01818181818181818,
+        "recall": 1.0,
+        "f1": 0.03571428571428572,
+        "supporting_facts_precision": 0.01818181818181818,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03508771929824561,
+        "num_retrieved": 55,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 55,
+          "filtered_count": 55,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which airplane was this Major test-flying after whom the base, that 514th Flight Test Squadron is stated at, is named?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.041666666666666664,
+        "recall": 1.0,
+        "f1": 0.07999999999999999,
+        "supporting_facts_precision": 0.041666666666666664,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.07692307692307693,
+        "num_retrieved": 24,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 24,
+          "filtered_count": 24,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Based on a True Story... is an album by which country music star, with the single My Eyes?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.041666666666666664,
+        "recall": 1.0,
+        "f1": 0.07999999999999999,
+        "supporting_facts_precision": 0.041666666666666664,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07999999999999999,
+        "num_retrieved": 48,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 48,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Over how many centuries were the \"dwelling place of the dead\" built?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.05405405405405406,
+        "recall": 1.0,
+        "f1": 0.10256410256410257,
+        "supporting_facts_precision": 0.05405405405405406,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.0975609756097561,
+        "num_retrieved": 37,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 37,
+          "filtered_count": 37,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was the British author who wrote the novel on which \"Here We Go Round the Mulberry Bush\" was based born? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.027777777777777776,
+        "recall": 1.0,
+        "f1": 0.05405405405405406,
+        "supporting_facts_precision": 0.027777777777777776,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05263157894736842,
+        "num_retrieved": 36,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 36,
+          "filtered_count": 36,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who died first, George Archainbaud or Ralph Murphy?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 29,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 29,
+          "filtered_count": 29,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which component of shellite has the formula (ON)CHOH?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 38,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The Argentine PGA Championship record holder has won how many tournaments worldwide?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.022727272727272728,
+        "recall": 1.0,
+        "f1": 0.044444444444444446,
+        "supporting_facts_precision": 0.022727272727272728,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04347826086956522,
+        "num_retrieved": 44,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Suicide's 1977 released album features a song based on what brand's comic character?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 39,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What other political position did the person who introduced the DISCLOSE Act hold?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.025,
+        "recall": 1.0,
+        "f1": 0.04878048780487806,
+        "supporting_facts_precision": 0.025,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.047619047619047616,
+        "num_retrieved": 40,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 40,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Were the bands Skin Yard and Ostava from the U.S.?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 32,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Daryl Hall and Gerry Marsden both musicians?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 46,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What major truck road is located in Backford Cross?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.021739130434782608,
+        "recall": 1.0,
+        "f1": 0.042553191489361694,
+        "supporting_facts_precision": 0.021739130434782608,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.041666666666666664,
+        "num_retrieved": 46,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In which role did Caroline Carver played in a 1999 Hallmark Entertainment made-for-TV fantasy movie?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.07692307692307693,
+        "recall": 1.0,
+        "f1": 0.14285714285714288,
+        "supporting_facts_precision": 0.07692307692307693,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.14285714285714288,
+        "num_retrieved": 26,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 26,
+          "filtered_count": 26,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What's the name of the fantasy film starring Sarah Bolger, featuring a New England family who discover magical creatures around their estate?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.0625,
+        "recall": 1.0,
+        "f1": 0.11764705882352941,
+        "supporting_facts_precision": 0.0625,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.11428571428571428,
+        "num_retrieved": 32,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Maxeda has been owned since 2004 by which American multinational equity firm?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.07692307692307693,
+        "recall": 1.0,
+        "f1": 0.14285714285714288,
+        "supporting_facts_precision": 0.07692307692307693,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.14285714285714288,
+        "num_retrieved": 39,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The youngest daughter of Lady Mary-Gaye Curzon stars with Douglas Smith and Lucien Laviscount  in what 2017 film?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.08823529411764706,
+        "recall": 1.0,
+        "f1": 0.1621621621621622,
+        "supporting_facts_precision": 0.08823529411764706,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1621621621621622,
+        "num_retrieved": 34,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Mummulgum is a stop on the Bruxner Highway before reaching the town on the banks of which river?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1": 0.1111111111111111,
+        "supporting_facts_precision": 0.058823529411764705,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1111111111111111,
+        "num_retrieved": 34,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which American audio engineer and clandestine chemist, who was a key figure in the San Francisco Bay Area hippie movement during the 1960s recorded the album \"Old and in the Way?\"",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.045454545454545456,
+        "recall": 1.0,
+        "f1": 0.08695652173913045,
+        "supporting_facts_precision": 0.045454545454545456,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08510638297872342,
+        "num_retrieved": 44,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was the palace founded at which Columba de Dunbar died in 1435?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.03225806451612903,
+        "recall": 1.0,
+        "f1": 0.0625,
+        "supporting_facts_precision": 0.03225806451612903,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06060606060606061,
+        "num_retrieved": 31,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where is the Bubblegum Alley, that is similar to Gum Wall, located in California?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.046511627906976744,
+        "recall": 1.0,
+        "f1": 0.08888888888888888,
+        "supporting_facts_precision": 0.046511627906976744,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08695652173913045,
+        "num_retrieved": 43,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "At what venue was the January 2, 2012 game featured the University of Louisville team?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which film was Oscar nominated, LaLee's Kin: The Legacy of Cotton or Gimme Shelter, the 1970 Rolling Stones documentary?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.10344827586206896,
+        "recall": 1.0,
+        "f1": 0.1875,
+        "supporting_facts_precision": 0.10344827586206896,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1875,
+        "num_retrieved": 29,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 29,
+          "filtered_count": 29,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which board game was published most recently, Pirate's Cove or Catan?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Alice David is the voice of Lara Croft in a video game developed by which company ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.022727272727272728,
+        "recall": 1.0,
+        "f1": 0.044444444444444446,
+        "supporting_facts_precision": 0.022727272727272728,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04347826086956522,
+        "num_retrieved": 44,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which Eminem album included vocals from a singer who had an album titled \"Unapologetic\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.014925373134328358,
+        "recall": 1.0,
+        "f1": 0.029411764705882353,
+        "supporting_facts_precision": 0.014925373134328358,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.02898550724637681,
+        "num_retrieved": 67,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 67,
+          "filtered_count": 67,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "This American crime film set in South Los Angeles was written and directed by the same director and writer of screenwriter of \"Street Kings\", \"End of Watch\", \"Sabotage\", \"Fury\" and what other film? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.1111111111111111,
+        "recall": 1.0,
+        "f1": 0.19999999999999998,
+        "supporting_facts_precision": 0.1111111111111111,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.19999999999999998,
+        "num_retrieved": 36,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 36,
+          "filtered_count": 36,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "SuperMansion starred the actress who had a recurring role as whom on Workaholics?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 50,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 51,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The 1974 Texas Tech Raiders football team represented what public research university in Lubbock, Texas?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.019230769230769232,
+        "recall": 1.0,
+        "f1": 0.03773584905660378,
+        "supporting_facts_precision": 0.019230769230769232,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.037037037037037035,
+        "num_retrieved": 52,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "During Siege of Bharatpur, which Commander-in-Chief of Ireland and Commander-in-Chief of India contributed to the storming of the castle?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.021739130434782608,
+        "recall": 1.0,
+        "f1": 0.042553191489361694,
+        "supporting_facts_precision": 0.021739130434782608,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.041666666666666664,
+        "num_retrieved": 46,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "For what type of work is the production company for The Year Without a Santa Claus best known?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.017857142857142856,
+        "recall": 1.0,
+        "f1": 0.03508771929824561,
+        "supporting_facts_precision": 0.017857142857142856,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03448275862068965,
+        "num_retrieved": 56,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 56,
+          "filtered_count": 56,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What year was the film that starred the composer for \"The Naked Brothers Band\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1": 0.1111111111111111,
+        "supporting_facts_precision": 0.058823529411764705,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.10810810810810811,
+        "num_retrieved": 34,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The author of Sexual Politics attended which British University?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.05263157894736842,
+        "recall": 1.0,
+        "f1": 0.1,
+        "supporting_facts_precision": 0.05263157894736842,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.09756097560975609,
+        "num_retrieved": 38,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who had the best singles ranking, Roberta Vinci or Jorge Lozano?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.07692307692307693,
+        "recall": 1.0,
+        "f1": 0.14285714285714288,
+        "supporting_facts_precision": 0.07692307692307693,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.14285714285714288,
+        "num_retrieved": 39,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Both Truth in Science and Discovery embrace what campaign?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.018518518518518517,
+        "recall": 1.0,
+        "f1": 0.03636363636363636,
+        "supporting_facts_precision": 0.018518518518518517,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03571428571428571,
+        "num_retrieved": 54,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 54,
+          "filtered_count": 54,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Josey Scott and Ian Watkins were both promising musicians. Which of these talented men was incarcerated, impacting his career with a rock band?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.029411764705882353,
+        "recall": 1.0,
+        "f1": 0.05714285714285715,
+        "supporting_facts_precision": 0.029411764705882353,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05555555555555555,
+        "num_retrieved": 34,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The movies Queen of Blood and Battle Beyond the Sun both contained scenes from what 1959 Soviet feature?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.034482758620689655,
+        "recall": 1.0,
+        "f1": 0.06666666666666667,
+        "supporting_facts_precision": 0.034482758620689655,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06451612903225806,
+        "num_retrieved": 29,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 29,
+          "filtered_count": 29,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who was born first, Erika Jayne or Marco Da Silva",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05128205128205128,
+        "recall": 1.0,
+        "f1": 0.09756097560975609,
+        "supporting_facts_precision": 0.05128205128205128,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.09756097560975609,
+        "num_retrieved": 39,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 40,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When did the English local newspaper, featuring the sculpture and war memorial in the Forbury gardens, change names?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.038461538461538464,
+        "recall": 1.0,
+        "f1": 0.07407407407407407,
+        "supporting_facts_precision": 0.038461538461538464,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.07407407407407407,
+        "num_retrieved": 52,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name of the Isles who were led by Aonghus M\u00f3r and covered a total land area of over 8300 km2?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.06,
+        "recall": 1.0,
+        "f1": 0.11320754716981131,
+        "supporting_facts_precision": 0.06,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.11320754716981131,
+        "num_retrieved": 50,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who is Bruce Spizer an expert on, known as the most influential act of the rock era?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0625,
+        "recall": 1.0,
+        "f1": 0.11764705882352941,
+        "supporting_facts_precision": 0.0625,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.11764705882352941,
+        "num_retrieved": 32,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 32,
+          "filtered_count": 32,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which song was behind the third single on the album  \"A Lot About Livin' (And a Little 'bout Love)\" for two weeks on the country charts?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.030303030303030304,
+        "recall": 1.0,
+        "f1": 0.05882352941176471,
+        "supporting_facts_precision": 0.030303030303030304,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.05555555555555555,
+        "num_retrieved": 33,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 41,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What occupation was shared by David Yates and Pietro Germi?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.03571428571428571,
+        "recall": 1.0,
+        "f1": 0.0689655172413793,
+        "supporting_facts_precision": 0.03571428571428571,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06666666666666667,
+        "num_retrieved": 28,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 28,
+          "filtered_count": 28,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Marcus Wayne Garland spent nine seasons with an American professional baseball team that is based in Baltimore, Maryland, and was one of the AMerican League's original eight charter franchises when the league was established in what year?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.046153846153846156,
+        "recall": 1.0,
+        "f1": 0.08823529411764706,
+        "supporting_facts_precision": 0.046153846153846156,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.08823529411764706,
+        "num_retrieved": 65,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 65,
+          "filtered_count": 65,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The lamp used in many lighthouses is similiar to this type of lamp patented in 1780 by Aim\u00e9 Argand?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.058823529411764705,
+        "recall": 1.0,
+        "f1": 0.1111111111111111,
+        "supporting_facts_precision": 0.058823529411764705,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1111111111111111,
+        "num_retrieved": 34,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The songs from the sountrack to \"When Harry Met Sally\" are performed by a singer that has had how many top 20 US albums?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02631578947368421,
+        "recall": 1.0,
+        "f1": 0.05128205128205127,
+        "supporting_facts_precision": 0.02631578947368421,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05,
+        "num_retrieved": 38,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Broughtonia and Laeliocattleya both orchids?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.030303030303030304,
+        "recall": 1.0,
+        "f1": 0.05882352941176471,
+        "supporting_facts_precision": 0.030303030303030304,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05714285714285715,
+        "num_retrieved": 33,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 33,
+          "filtered_count": 33,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Where was the world cup hosted that Algeria qualified for the first time into the round of 16?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02040816326530612,
+        "recall": 1.0,
+        "f1": 0.039999999999999994,
+        "supporting_facts_precision": 0.02040816326530612,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.039215686274509796,
+        "num_retrieved": 49,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 49,
+          "filtered_count": 49,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which was fought earlier in our nation's history, the Seven Days Battles or the Battle of Manila?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What retailer in ABQ Uptown is headquarted in Poole, Dorset, United Kingdom?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.021739130434782608,
+        "recall": 1.0,
+        "f1": 0.042553191489361694,
+        "supporting_facts_precision": 0.021739130434782608,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.041666666666666664,
+        "num_retrieved": 46,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What football club plays in the area between the old tool gates: Brook Bar and Trafford bar?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.03389830508474576,
+        "recall": 1.0,
+        "f1": 0.06557377049180328,
+        "supporting_facts_precision": 0.03389830508474576,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.06451612903225806,
+        "num_retrieved": 59,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 59,
+          "filtered_count": 59,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The song \"Chim Chim Cher-ee\" can be heard  in the \"Mary Poppins\" scene of a Disney ride that debuted in what year?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.0196078431372549,
+        "recall": 1.0,
+        "f1": 0.038461538461538464,
+        "supporting_facts_precision": 0.0196078431372549,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03773584905660377,
+        "num_retrieved": 51,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 51,
+          "filtered_count": 51,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who held the record for the longest service in the Australian Parliament for a woman, and was surpassed by  a former Australian politician who was the 29th Speaker of the House of Representatives?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.06451612903225806,
+        "recall": 1.0,
+        "f1": 0.12121212121212122,
+        "supporting_facts_precision": 0.06451612903225806,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.12121212121212122,
+        "num_retrieved": 31,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 31,
+          "filtered_count": 31,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which man who presented the Australia 2022 FIFA World Cup bid was born on October 22, 1930?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.022222222222222223,
+        "recall": 1.0,
+        "f1": 0.04347826086956522,
+        "supporting_facts_precision": 0.022222222222222223,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.0425531914893617,
+        "num_retrieved": 45,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What major city is the Faith Lutheran Middle School and High School located by?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 50,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What British singer-songwriter hosted the 16th Annual Young Hollywood Awards?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.045454545454545456,
+        "recall": 1.0,
+        "f1": 0.08695652173913045,
+        "supporting_facts_precision": 0.045454545454545456,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08510638297872342,
+        "num_retrieved": 44,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 44,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who did the Star and Dagger bass player marry?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 54,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 54,
+          "filtered_count": 54,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In 2017, what was 3/4th of the organization that also has a Center for Veterinary Medicine as well as part of the U.S. Department of Health and Human Services, spent on?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 51,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 51,
+          "filtered_count": 51,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which came out first, Dinosaur or McFarland, USA",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 46,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Both Bishop Carroll Catholic High School and Kapaun Mt. Carmel Catholic High School are located in which city in Kansas?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.08333333333333333,
+        "recall": 1.0,
+        "f1": 0.15384615384615385,
+        "supporting_facts_precision": 0.08333333333333333,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.15384615384615385,
+        "num_retrieved": 36,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 36,
+          "filtered_count": 36,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What was the 58th quadrennial American presidential election held after the 2016 Michigan Democratic primary?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05405405405405406,
+        "recall": 1.0,
+        "f1": 0.10256410256410257,
+        "supporting_facts_precision": 0.05405405405405406,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.10256410256410257,
+        "num_retrieved": 37,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 37,
+          "filtered_count": 37,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "This Celtic ruler who was born in AD 43 ruled southeastern Britain prior to conquest by which empire?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02702702702702703,
+        "recall": 1.0,
+        "f1": 0.052631578947368425,
+        "supporting_facts_precision": 0.02702702702702703,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05128205128205129,
+        "num_retrieved": 37,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 37,
+          "filtered_count": 37,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the name of the detective novelist parent of the author of '\"Q\" Is for Quarry'?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.023809523809523808,
+        "recall": 1.0,
+        "f1": 0.046511627906976744,
+        "supporting_facts_precision": 0.023809523809523808,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04545454545454545,
+        "num_retrieved": 42,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the birthplace of the Senator who represents the first of 62 districts in the State Senate?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.046511627906976744,
+        "recall": 1.0,
+        "f1": 0.08888888888888888,
+        "supporting_facts_precision": 0.046511627906976744,
+        "supporting_facts_recall": 0.6666666666666666,
+        "supporting_facts_f1": 0.08695652173913045,
+        "num_retrieved": 43,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 44,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The Memphis Hustle are based in a suburb of a city with a population of what in 2010?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.0851063829787234,
+        "recall": 1.0,
+        "f1": 0.1568627450980392,
+        "supporting_facts_precision": 0.0851063829787234,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1568627450980392,
+        "num_retrieved": 47,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 47,
+          "filtered_count": 47,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which songwriting duo composed music for \"La La Land\", and created lyrics for \"A Christmas Story: The Musical\"? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.11428571428571428,
+        "recall": 1.0,
+        "f1": 0.20512820512820512,
+        "supporting_facts_precision": 0.11428571428571428,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.20512820512820512,
+        "num_retrieved": 35,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which of the city at the south of Shelly Beach, New South Wales is a local government area in the Hunter region of New South Wales, Australia?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.024390243902439025,
+        "recall": 1.0,
+        "f1": 0.047619047619047616,
+        "supporting_facts_precision": 0.024390243902439025,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.046511627906976744,
+        "num_retrieved": 41,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 41,
+          "filtered_count": 41,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Are Bamboo Ma\u00f1alac and Danny Jones both musicians?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02857142857142857,
+        "recall": 1.0,
+        "f1": 0.05555555555555556,
+        "supporting_facts_precision": 0.02857142857142857,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.05405405405405405,
+        "num_retrieved": 35,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Works by Hanna Leena Kristiina Varis are part of a collection in a museum that houses approximately 65,000 what?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.11428571428571428,
+        "recall": 1.0,
+        "f1": 0.20512820512820512,
+        "supporting_facts_precision": 0.11428571428571428,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.20512820512820512,
+        "num_retrieved": 35,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "When was the Western Germanic language spoken from which the small settlement situated on the river Leda opposite Leer derives its name?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Born on 6 March 1937, this man was also a citizen of the United Kingdom.",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 17,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 17,
+          "filtered_count": 17,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What country does Hatton Hill and Hatton Castle, Angus have in common?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.047619047619047616,
+        "recall": 1.0,
+        "f1": 0.0909090909090909,
+        "supporting_facts_precision": 0.047619047619047616,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.0909090909090909,
+        "num_retrieved": 42,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What podcast was the cheif executive officer of Nerdist Industries a guest on?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.014084507042253521,
+        "recall": 1.0,
+        "f1": 0.02777777777777778,
+        "supporting_facts_precision": 0.014084507042253521,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.027027027027027032,
+        "num_retrieved": 71,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 71,
+          "filtered_count": 71,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Randall Cunningham II was a multi-sport athlete at the high school located in what Nevada city?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.019230769230769232,
+        "recall": 1.0,
+        "f1": 0.03773584905660378,
+        "supporting_facts_precision": 0.019230769230769232,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.037037037037037035,
+        "num_retrieved": 52,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 53,
+          "filtered_count": 52,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which English musician is known for both the songs \"See Yourself\" and \"Withing You Without You\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.017241379310344827,
+        "recall": 1.0,
+        "f1": 0.03389830508474576,
+        "supporting_facts_precision": 0.017241379310344827,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.03333333333333333,
+        "num_retrieved": 58,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 58,
+          "filtered_count": 58,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which professional ice hockey position does the Captain of the National Hockey League All-Star Game \"Away Team\" play?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02,
+        "recall": 1.0,
+        "f1": 0.0392156862745098,
+        "supporting_facts_precision": 0.02,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.038461538461538464,
+        "num_retrieved": 50,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 52,
+          "filtered_count": 50,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What year did the series on CBS, starring the actor who known for his role in \"Rebel Without a Cause,\" air?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 49,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 49,
+          "filtered_count": 49,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What season was the character introduced that becomes the main antagonist in the  following season, from the animated television series created by Bryan Konietzko and Michael Dante DiMartino as a sequel to \"\", which aired from 2005 to 2008? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.09302325581395349,
+        "recall": 1.0,
+        "f1": 0.1702127659574468,
+        "supporting_facts_precision": 0.09302325581395349,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1702127659574468,
+        "num_retrieved": 43,
+        "num_gold": 4,
+        "num_intersection": 4,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 43,
+          "filtered_count": 43,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Who were the directors of the 2009 American science fiction film starring the actor who played Dexter Morgan in the Showtime TV Network series \"Dexter\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02564102564102564,
+        "recall": 1.0,
+        "f1": 0.05,
+        "supporting_facts_precision": 0.02564102564102564,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.048780487804878044,
+        "num_retrieved": 39,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 39,
+          "filtered_count": 39,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which travel parody series featured American actor, comedian, and radio host best known as the host of \"The Joe Schmo Show\"?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.029411764705882353,
+        "recall": 1.0,
+        "f1": 0.05714285714285715,
+        "supporting_facts_precision": 0.029411764705882353,
+        "supporting_facts_recall": 0.3333333333333333,
+        "supporting_facts_f1": 0.05405405405405406,
+        "num_retrieved": 34,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 34,
+          "filtered_count": 34,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Do The Importance of Being Icelandic and The Five Obstructions belong to different film genres ?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.07692307692307693,
+        "recall": 1.0,
+        "f1": 0.14285714285714288,
+        "supporting_facts_precision": 0.07692307692307693,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.14285714285714288,
+        "num_retrieved": 26,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 26,
+          "filtered_count": 26,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Tefik Selim Mborja was a part of a party that held power in Albania until what year? ",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.021739130434782608,
+        "recall": 1.0,
+        "f1": 0.042553191489361694,
+        "supporting_facts_precision": 0.021739130434782608,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.041666666666666664,
+        "num_retrieved": 46,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 46,
+          "filtered_count": 46,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Joe Walker played for which team that ends their regular season with the Civil War rivalry game?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 4,
+      "hopfield": {
+        "precision": 0.0392156862745098,
+        "recall": 1.0,
+        "f1": 0.07547169811320754,
+        "supporting_facts_precision": 0.0392156862745098,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.07272727272727272,
+        "num_retrieved": 51,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 51,
+          "filtered_count": 51,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What station broadcast the episode \"Marry Me a Little, Marry Me a Little More\" , of the series created by Max Mutchnick and David Kohan?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.05263157894736842,
+        "recall": 1.0,
+        "f1": 0.1,
+        "supporting_facts_precision": 0.05263157894736842,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.1,
+        "num_retrieved": 38,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 38,
+          "filtered_count": 38,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Georges-Henri Bousquet translated the work of a historian who is of what heritage?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.014084507042253521,
+        "recall": 1.0,
+        "f1": 0.02777777777777778,
+        "supporting_facts_precision": 0.014084507042253521,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.027397260273972605,
+        "num_retrieved": 71,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 71,
+          "filtered_count": 71,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "In which city are the headquarters of the American research and scientific development company where Ravi Sethi worked as computer scientist located?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 3,
+      "hopfield": {
+        "precision": 0.08571428571428572,
+        "recall": 1.0,
+        "f1": 0.15789473684210528,
+        "supporting_facts_precision": 0.08571428571428572,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.15789473684210528,
+        "num_retrieved": 35,
+        "num_gold": 3,
+        "num_intersection": 3,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 35,
+          "filtered_count": 35,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What is the full name of the viral respiratory disease in which Yi Guan's research helped to prevent the outbreak of?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.024390243902439025,
+        "recall": 1.0,
+        "f1": 0.047619047619047616,
+        "supporting_facts_precision": 0.024390243902439025,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.046511627906976744,
+        "num_retrieved": 41,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 41,
+          "filtered_count": 41,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Which Kentucky Writers Hall of Fame author has had works published by Dim Gray Bar Press?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.044444444444444446,
+        "recall": 1.0,
+        "f1": 0.0851063829787234,
+        "supporting_facts_precision": 0.044444444444444446,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.0851063829787234,
+        "num_retrieved": 45,
+        "num_gold": 2,
+        "num_intersection": 2,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 45,
+          "filtered_count": 45,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What director worked with Vikram Bhatt on a film starring actors Rajneesh Duggal and Adah Sharma?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 5,
+      "hopfield": {
+        "precision": 0.11904761904761904,
+        "recall": 1.0,
+        "f1": 0.21276595744680848,
+        "supporting_facts_precision": 0.11904761904761904,
+        "supporting_facts_recall": 1.0,
+        "supporting_facts_f1": 0.21276595744680848,
+        "num_retrieved": 42,
+        "num_gold": 5,
+        "num_intersection": 5,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 42,
+          "filtered_count": 42,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": " Robert Smith founded the multinational company headquartered in what city?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.034482758620689655,
+        "recall": 1.0,
+        "f1": 0.06666666666666667,
+        "supporting_facts_precision": 0.034482758620689655,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.06451612903225806,
+        "num_retrieved": 29,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 29,
+          "filtered_count": 29,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "What amount was the settlement that the character from the Son of al Quada got in 2017?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "supporting_facts_precision": 0.0,
+        "supporting_facts_recall": 0.0,
+        "supporting_facts_f1": 0.0,
+        "num_retrieved": 66,
+        "num_gold": 0,
+        "num_intersection": 0,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 66,
+          "filtered_count": 66,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "Considered the strongest recorded tropical cyclone, which cyclone had a film made about it in 2007?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.01282051282051282,
+        "recall": 1.0,
+        "f1": 0.02531645569620253,
+        "supporting_facts_precision": 0.01282051282051282,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.025,
+        "num_retrieved": 78,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 78,
+          "filtered_count": 78,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    },
+    {
+      "question": "The 2000 British film Snatch was later adapted into a television series for what streaming service?",
+      "question_type": "multi-hop",
+      "num_gold_facts": 2,
+      "hopfield": {
+        "precision": 0.02127659574468085,
+        "recall": 1.0,
+        "f1": 0.04166666666666667,
+        "supporting_facts_precision": 0.02127659574468085,
+        "supporting_facts_recall": 0.5,
+        "supporting_facts_f1": 0.04081632653061224,
+        "num_retrieved": 47,
+        "num_gold": 1,
+        "num_intersection": 1,
+        "multi_hop_success": 1,
+        "retrieval_metadata": {
+          "initial_count": 8,
+          "expanded_count": 47,
+          "filtered_count": 47,
+          "alpha": 0.9
+        }
+      },
+      "rag": {}
+    }
+  ]
+}

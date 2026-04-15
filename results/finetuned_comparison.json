@@ -1,0 +1,247 @@
+{
+  "per_example": {
+    "hopfield": {
+      "answers": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retrieved_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "FineTuned_SimpleDenseRAG": {
+      "answers": [
+        "Based on: Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of ...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: 1920s. Discussed by: Albert Einstei...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1920s. Discussed by: Albert Einstein Topic: Attributed in posthumous publications. Dis...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Computers are actually pretty simple. We\u2019re sitting here on a bench in this cafe. Let\u2019s assum...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1990s. Discussed by: Steve Jobs...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Dialogue. Discussed by: Steve Jobs Topic: 1990s. Discussed by: Steve Jobs...",
+        "Based on: Albert Einstein is known for: Topics: Quotes, 1890s, 1900s Notable quote: In his original statement Einstein was probably referring to the actions of ...",
+        "Based on: Common to all these types is the anthropomorphic character of the idea of God. Only exceptionally gifted individuals or especially noble communities r...",
+        "Based on: In his original statement Einstein was probably referring to the actions of the Emergency Covenant of Pastors organized by Martin Niem\u00f6ller , and the ...",
+        "Based on: The most beautiful experience we can have is the mysterious. It is the fundamental emotion that stands at the cradle of true art and true science. Who..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.125,
+        0.15384615384615385,
+        0.08333333333333334,
+        0.07142857142857144,
+        0.15384615384615385,
+        0.0,
+        0.14285714285714288,
+        0.0,
+        0.06896551724137931,
+        0.0
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "FineTuned_FiDRAG": {
+      "answers": [
+        "Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of the people some of the time, but... One of the hardest things, when you're trying to affect change, is that people like Topic: Quotes about Jobs. Discussed by: Steve Jobs",
+        "Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Quotes about Jobs. Discussed by: Steve Jobs",
+        "Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1920s. Discussed by: Albert Einstein",
+        "Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Computers are actually pretty simple. We\u2019re sitting here on a bench in this cafe. Let\u2019s assume that you understood only the most rudimentary of directions and you asked how to find the rest room. I would have to describe it to you in very specific and precise instructions. I might say, \"Scoot sideways two meters off the bench. Stand erect. Lift left foot. Bend left knee until it is horizontal. Extend left foot and shift weight 300 centimeters forward \u2026\" and on and on. If you could interpret all those instructions 100 times faster than any other person in this cafe, you would appear to be a magician: You could run over and grab a milk shake and bring it back and set it on the table and snap your fingers, and I\u2019d think you made the milk shake appear, because it was so fast relative to my perception. That\u2019s exactly what a computer does. It takes these very, very simple-minded instructions \u2014 \"Go fetch a number, add it to this number, put the result there, perceive if it\u2019s greater than this other number\"\u2014but executes them at a rate of, let\u2019s say, 1,000,000 per second. At 1,000,000 per second, the results appear to be magic. \u2026 Most people have no concept of how an automatic transmission works, yet they know how to drive a car. You don't have to study physics to understand the laws of motion to drive a car. You don't have to understand any of this stuff to use Macintosh.",
+        "Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein",
+        "Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Dialogue. Discussed by: Steve Jobs",
+        "Albert Einstein is known for: Topics: Quotes, 1890s, 1900s Notable quote: In his original statement Einstein was probably referring to the actions of the Emergency Covenant of Pastors organized by Martin Niem\u00f6ller , and the Confessing Church which he and other prominent chu Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein",
+        "Common to all these types is the anthropomorphic character of the idea of God. Only exceptionally gifted individuals or especially noble communities rise essentially above this level; in these there is found a third level of religious experience, even if it is seldom found in a pure form. I will call it the cosmic religious sense. This is hard to make clear to those who do not experience it, since it does not involve an anthropomorphic idea of God; the individual feels the vanity of human desires and aims, and the nobility and marvelous order which are revealed in nature and in the world of thought. He feels the individual destiny as an imprisonment and seeks to experience the totality of existence as a unity full of significance. Indications of this cosmic religious sense can be found even on earlier levels of development\u2014for example, in the Psalms of David and in the Prophets. The cosmic element is much stronger in Buddhism, as, in particular, Schopenhauer 's magnificent essays have shown us. The religious geniuses of all times have been distinguished by this cosmic religious sense, which recognizes neither dogmas nor God made in man's image. Consequently there cannot be a church whose chief doctrines are based on the cosmic religious experience. It comes about, therefore, that we find precisely among the heretics of all ages men who were inspired by this highest religious experience; often they appeared to their contemporaries as atheists, but sometimes also as saints. Viewed from this angle, men like Democritus , Francis of Assisi , and Spinoza are near to one another. Wording in Ideas and Opinions : Common to all these types is the anthropomorphic character of their conception of God. In general, only individuals of exceptional endowments, and exceptionally high-minded communities, rise to any considerable extent above this level. But there is a third stage of religious experience which belongs to all of them, even though it is rarely found in a pure form: I shall call it cosmic religious feeling. It is very difficult to elucidate this feeling to anyone who is entirely without it, especially as there is no anthropomorphic conception of God corresponding to it. The individual feels the futility of human desires and aims and the sublimity and marvelous order which reveal themselves both in nature and in the world of thought. Individual existence impresses him as a sort of prison and he wants to experience the universe as a single significant whole. The beginnings of cosmic religious feeling already appear at an early stage of development, e.g., in many of the Psalms of David and in some of the Prophets. Buddhism, as we have learned especially from the wonderful writings of Schopenhauer, contains a much stronger element of this. The religious geniuses of all ages have been distinguished by this kind of religious feeling, which knows no dogma and no God conceived in man's image; so that there can be no church whose central teachings are based on it. Hence it is precisely among the heretics of every age that we find men who were filled with this highest kind of religious feeling and were in many cases regarded by their contemporaries as atheists, sometimes also as saints. Looked at in this light, men like Democritus, Francis of Assisi, and Spinoza are closely akin to one another. The intuitive mind is a sacred gift and the rational mind is a faithful servant. We have created a society that honors the servant and has forgotten the gift. Commonly quoted on the internet, and also in recent books such as Planetary Survival Manual by Matthew Stein (2000), p. 51. Stein's book is the earliest published source located with that precise version of the quote, but the quote can be found in earlier Usenet posts such as this one from 1995 , and other published variants of the quote using the words \"sacred gift\" can be found earlier. A Google Books search with the date range restricted to 1900-1990 shows only a handful in the 1980s and 1970s, and several of them attribute it to The Metaphoric Mind by Bob Samples (1976), which also seems to be the earliest published variant. Samples does not provide an exact quote, but writes on p. 26: \"Albert Einstein called the intuitive or metaphoric mind a sacred gift. He added that the rational mind was a faithful servant. It is paradoxical that in the context of modern life we have begun to worship the servant and defile the divine.\" It seems as if the last sentence about worshipping the servant is just Samples' own comment (though in later variants it became part of the supposed quote), while the earlier sentences only paraphrase something that Samples claims Einstein to have said. Einstein had many quotes about the value of intuition and imagination, but the specific word \"gift\" can be found in a comment remembered by J\u00e1nos Plesch in the section Attributed in posthumous publications , \"When I examine myself and my methods of thought I come to the conclusion that the gift of fantasy has meant more to me than my talent for absorbing positive knowledge.\" So, Bob Samples might have been paraphrasing that comment. Likewise Einstein had a number of quotes about the intellect being secondary to intuition, but the language of the intellect \"serving\" can be found in a quote from the Out of My Later Years (1950) section, \"And certainly we should take care not to make the intellect our god; it has, of course, powerful muscles, but no personality. It cannot lead, it can only serve; and it is not fastidious in its choice of a leader.\"",
+        "In his original statement Einstein was probably referring to the actions of the Emergency Covenant of Pastors organized by Martin Niem\u00f6ller , and the Confessing Church which he and other prominent churchmen such as Karl Barth and Dietrich Bonhoeffer established in opposition to Nazi policies. Einstein also made some scathingly negative comments about the behavior of the Church under the Nazi regime (and its behavior towards Jews throughout history) in a 1943 conversation with William Hermanns recorded in Hermanns' book Einstein and the Poet (1983). On p. 63 Hermanns records him saying \"Never in history has violence been so widespread as in Nazi Germany. The concentration camps make the actions of Genghis Khan look like child's play. But what makes me shudder is that the Church is silent. One doesn't need to be a prophet to say, 'The Catholic Church will pay for this silence.' Dr. Hermanns, you will live to see that there is moral law in the universe. . . .There are cosmic laws, Dr. Hermanns. They cannot be bribed by prayers or incense. What an insult to the principles of creation. But remember, that for God a thousand years is a day. This power maneuver of the Church, these Concordats through the centuries with worldly powers . . . the Church has to pay for it. We live now in a scientific age and in a psychological age. You are a sociologist, aren't you? You know what the Herdenmenschen (men of herd mentality) can do when they are organized and have a leader, especially if he is a spokesmen for the Church. I do not say that the unspeakable crimes of the Church for 2000 years had always the blessings of the Vatican, but it vaccinated its believers with the idea: We have the true God, and the Jews have crucified Him. The Church sowed hate instead of love, though the Ten Commandments state: Thou shalt not kill.\" And then on p. 64 : \"I'm not a Communist but I can well understand why they destroyed the Church in Russia. All the wrongs come home, as the proverb says. The Church will pay for its dealings with Hitler, and Germany, too.\" And on p. 65 : \"I don't like to implant in youth the Church's doctrine of a personal God, because that Church has behaved so inhumanely in the past 2000 years. The fear of punishment makes the people march. Consider the hate the Church manifested against the Jews and then against the Muslims, the Crusades with their crimes, the burning stakes of the Inquisition, the tacit consent of Hitler's actions while the Jews and the Poles dug their own graves and were slaughtered. And Hitler is said to have been an altar boy! The truly religious man has no fear of life and no fear of death\u2014and certainly no blind faith; his faith must be in his conscience. . . . I am therefore against all organized religion. Too often in history, men have followed the cry of battle rather than the cry of truth.\" When Hermanns asked him \"Isn't it only human to move along the line of least resistance?\", Einstein responded \"Yes. It is indeed human, as proved by Cardinal Pacelli, who was behind the Concordat with Hitler. Since when can one make a pact with Christ and Satan at the same time? And he is now the Pope! The moment I hear the word 'religion', my hair stands on end. The Church has always sold itself to those in power, and agreed to any bargain in return for immunity. It would have been fine if the spirit of religion had guided the Church; instead, the Church determined the spirit of religion. Churchmen through the ages have fought political and institutional corruption very little, so long as their own sanctity and church property were preserved.\" Einstein also made some scathingly negative comments about the behavior of the Church under the Nazi regime (and its behavior towards Jews throughout history) in a 1943 conversation with William Hermanns recorded in Hermanns' book Einstein and the Poet (1983). On p. 63 Hermanns records him saying \"Never in history has violence been so widespread as in Nazi Germany. The concentration camps make the actions of Genghis Khan look like child's play. But what makes me shudder is that the Church is silent. One doesn't need to be a prophet to say, 'The Catholic Church will pay for this silence.' Dr. Hermanns, you will live to see that there is moral law in the universe. . . .There are cosmic laws, Dr. Hermanns. They cannot be bribed by prayers or incense. What an insult to the principles of creation. But remember, that for God a thousand years is a day. This power maneuver of the Church, these Concordats through the centuries with worldly powers . . . the Church has to pay for it. We live now in a scientific age and in a psychological age. You are a sociologist, aren't you? You know what the Herdenmenschen (men of herd mentality) can do when they are organized and have a leader, especially if he is a spokesmen for the Church. I do not say that the unspeakable crimes of the Church for 2000 years had always the blessings of the Vatican, but it vaccinated its believers with the idea: We have the true God, and the Jews have crucified Him. The Church sowed hate instead of love, though the Ten Commandments state: Thou shalt not kill.\" And then on p. 64 : \"I'm not a Communist but I can well understand why they destroyed the Church in Russia. All the wrongs come home, as the proverb says. The Church will pay for its dealings with Hitler, and Germany, too.\" And on p. 65 : \"I don't like to implant in youth the Church's doctrine of a personal God, because that Church has behaved so inhumanely in the past 2000 years. The fear of punishment makes the people march. Consider the hate the Church manifested against the Jews and then against the Muslims, the Crusades with their crimes, the burning stakes of the Inquisition, the tacit consent of Hitler's actions while the Jews and the Poles dug their own graves and were slaughtered. And Hitler is said to have been an altar boy! The truly religious man has no fear of life and no fear of death\u2014and certainly no blind faith; his faith must be in his conscience. . . . I am therefore against all organized religion. Too often in history, men have followed the cry of battle rather than the cry of truth.\" When Hermanns asked him \"Isn't it only human to move along the line of least resistance?\", Einstein responded \"Yes. It is indeed human, as proved by Cardinal Pacelli, who was behind the Concordat with Hitler. Since when can one make a pact with Christ and Satan at the same time? And he is now the Pope! The moment I hear the word 'religion', my hair stands on end. The Church has always sold itself to those in power, and agreed to any bargain in return for immunity. It would have been fine if the spirit of religion had guided the Church; instead, the Church determined the spirit of religion. Churchmen through the ages have fought political and institutional corruption very little, so long as their own sanctity and church property were preserved.\"",
+        "The most beautiful experience we can have is the mysterious. It is the fundamental emotion that stands at the cradle of true art and true science. Whoever does not know it and can no longer wonder, no longer marvel, is as good as dead, and his eyes are dimmed. It was the experience of mystery \u2014 even if mixed with fear \u2014 that engendered religion. A knowledge of the existence of something we cannot penetrate, our perceptions of the profoundest reason and the most radiant beauty, which only in their most primitive forms are accessible to our minds: it is this knowledge and this emotion that constitute true religiosity. In this sense, and only this sense, I am a deeply religious man. Variant translations: The fairest thing we can experience is the mysterious. It is the fundamental emotion which stands at the cradle of true art and true science. He who knows it not and can no longer wonder, no longer feel amazement, is as good as dead, a snuffed-out candle. It was the experience of mystery \u2014 even if mixed with fear \u2014 that engendered religion. A knowledge of the existence of something we cannot penetrate, of the manifestations of the profoundest reason and the most radiant beauty, which are only accessible to our reason in their most elementary forms \u2014 it is this knowledge and this emotion that constitute the truly religious attitude; in this sense, and in this alone, I am a deeply religious man. The finest emotion of which we are capable is the mystic emotion. Herein lies the germ of all art and all true science. Anyone to whom this feeling is alien, who is no longer capable of wonderment and lives in a state of fear is a dead man. To know that what is impenetrable for us really exists and manifests itself as the highest wisdom and the most radiant beauty, whose gross forms alone are intelligible to our poor faculties \u2014 this knowledge, this feeling ... that is the core of the true religious sentiment. In this sense, and in this sense alone, I rank myself among profoundly religious men. As quoted in After Einstein : Proceedings of the Einstein Centennial Celebration (1981) by Peter Barker and Cecil G. Shugart, p. 179 The most beautiful thing we can experience is the mysterious. It is the source of all true art and science. He to whom this emotion is a stranger, who can no longer pause to wonder and stand rapt in awe, is as good as dead: his eyes are closed. As quoted in Introduction to Philosophy (1935) by George Thomas White Patrick and Frank Miller Chapman, p. 44 The most beautiful emotion we can experience is the mysterious. It is the fundamental emotion that stands at the cradle of all true art and science. He to whom this emotion is a stranger, who can no longer wonder and stand rapt in awe, is as good as dead, a snuffed-out candle . To sense that behind anything that can be experienced there is something that our minds cannot grasp, whose beauty and sublimity reaches us only indirectly: this is religiousness. In this sense, and in this sense only, I am a devoutly religious man.\" He who can no longer pause to wonder and stand rapt in awe, is as good as dead; his eyes are closed. Topic: Attributed in posthumous publications. Discussed by: Albert Einstein"
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.06779661016949151,
+        0.2222222222222222,
+        0.125,
+        0.007604562737642585,
+        0.2222222222222222,
+        0.0,
+        0.07547169811320754,
+        0.002114164904862579,
+        0.0016142050040355124,
+        0.006956521739130435
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    "Original_SimpleDenseRAG": {
+      "answers": [
+        "Based on: Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of ...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: 1920s. Discussed by: Albert Einstei...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1920s. Discussed by: Albert Einstein Topic: Attributed in posthumous publications. Dis...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Computers are actually pretty simple. We\u2019re sitting here on a bench in this cafe. Let\u2019s assum...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1990s. Discussed by: Steve Jobs...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Dialogue. Discussed by: Steve Jobs Topic: 1990s. Discussed by: Steve Jobs...",
+        "Based on: Albert Einstein is known for: Topics: Quotes, 1890s, 1900s Notable quote: In his original statement Einstein was probably referring to the actions of ...",
+        "Based on: Common to all these types is the anthropomorphic character of the idea of God. Only exceptionally gifted individuals or especially noble communities r...",
+        "Based on: In his original statement Einstein was probably referring to the actions of the Emergency Covenant of Pastors organized by Martin Niem\u00f6ller , and the ...",
+        "Based on: The most beautiful experience we can have is the mysterious. It is the fundamental emotion that stands at the cradle of true art and true science. Who..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.125,
+        0.15384615384615385,
+        0.08333333333333334,
+        0.07142857142857144,
+        0.15384615384615385,
+        0.0,
+        0.14285714285714288,
+        0.0,
+        0.06896551724137931,
+        0.0
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ]
+    }
+  },
+  "aggregate": {
+    "hopfield": {
+      "exact_match": 0.0,
+      "f1_score": 0.0,
+      "em_std": 0.0,
+      "f1_std": 0.0,
+      "avg_retrieved": 0.0,
+      "total_examples": 10
+    },
+    "FineTuned_SimpleDenseRAG": {
+      "exact_match": 0.0,
+      "f1_score": 0.07992768725527347,
+      "em_std": 0.0,
+      "f1_std": 0.0602402002828584,
+      "avg_retrieved": 10.0,
+      "total_examples": 10
+    },
+    "FineTuned_FiDRAG": {
+      "exact_match": 0.0,
+      "f1_score": 0.07310022071128146,
+      "em_std": 0.0,
+      "f1_std": 0.08447464998751261,
+      "avg_retrieved": 10.0,
+      "total_examples": 10
+    },
+    "Original_SimpleDenseRAG": {
+      "exact_match": 0.0,
+      "f1_score": 0.07992768725527347,
+      "em_std": 0.0,
+      "f1_std": 0.0602402002828584,
+      "avg_retrieved": 10.0,
+      "total_examples": 10
+    }
+  },
+  "config": {
+    "people": [
+      "Steve Jobs",
+      "Albert Einstein"
+    ],
+    "num_questions": 10,
+    "alpha": 0.9,
+    "model_dir": "./models/finetuned"
+  }
+}

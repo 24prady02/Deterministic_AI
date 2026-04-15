@@ -1,0 +1,415 @@
+{
+  "per_example": {
+    "Hopfield": {
+      "answers": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retrieved_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multi_hop_success": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "SimpleDenseRAG": {
+      "answers": [
+        "Based on: Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of ...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: 1920s. Discussed by: Albert Einstei...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1920s. Discussed by: Albert Einstein Topic: Attributed in posthumous publications. Dis...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Computers are actually pretty simple. We’re sitting here on a bench in this cafe. Let’s assum...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1990s. Discussed by: Steve Jobs..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.125,
+        0.15384615384615385,
+        0.08333333333333334,
+        0.07142857142857144,
+        0.15384615384615385
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "multi_hop_success": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "FiDRAG": {
+      "answers": [
+        "True",
+        "True",
+        "True",
+        "Steve Jobs",
+        "True"
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "f1_scores": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "multi_hop_success": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "DPR_RAG": {
+      "answers": [
+        "Based on the context: Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of the people some of the time, but... One of the har...",
+        "Based on the context: Topic: Misattributed. Discussed by: Steve Jobs The hard part of what we're up against now is that people ask you about specifics and you can't tell them. A hundred years ago, if somebody had asked Ale...",
+        "Based on the context: Topic: Misattributed. Discussed by: Steve Jobs Aaron Sorkin : No. No. I knew what the general public knew, but not as much as a lot of people, I found out. The fandom is incredible, including the sort...",
+        "Based on the context: Computers are actually pretty simple. We’re sitting here on a bench in this cafe. Let’s assume that you understood only the most rudimentary of directions and you asked how to find the rest room. I wo...",
+        "Based on the context: Jobs : We live in an information economy. The problem is that information's usually impossible to get, at least in the right place, at the right time. The reason Federal Express won over its competito..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.0909090909090909,
+        0.09523809523809523,
+        0.09302325581395349,
+        0.0,
+        0.048780487804878044
+      ],
+      "retrieved_counts": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "multi_hop_success": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "IterativeRetrieval": {
+      "answers": [
+        "Based on: Steve Jobs is known for: Topics: Quotes, 1980s, 1990s Notable quote: Jobs: [ audible gasps from the audience ] Uh... You know, you can please some of ...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: 1920s. Discussed by: Albert Einstei...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1920s. Discussed by: Albert Einstein Topic: Attributed in posthumous publications. Dis...",
+        "Based on: Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Computers are actually pretty simple. We’re sitting here on a bench in this cafe. Let’s assum...",
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: 1990s. Discussed by: Steve Jobs..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.125,
+        0.15384615384615385,
+        0.08333333333333334,
+        0.07142857142857144,
+        0.15384615384615385
+      ],
+      "retrieved_counts": [
+        6,
+        6,
+        6,
+        7,
+        6
+      ],
+      "multi_hop_success": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "GraphBased": {
+      "answers": [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "retrieved_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "multi_hop_success": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "Hybrid": {
+      "answers": [
+        "Based on: Topic: Quotes about Jobs. Discussed by: Steve Jobs Topic: Dialogue. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein...",
+        "Based on: Topic: 1930s. Discussed by: Albert Einstein Albert Einstein is known for: Topics: Quotes, 1890s, 1900s Notable quote: In his original statement Einste...",
+        "Based on: Topic: Dialogue. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein Topic: Attributed in posthumous publications. Discu...",
+        "Based on: Topic: Dialogue. Discussed by: Steve Jobs Computers are actually pretty simple. We’re sitting here on a bench in this cafe. Let’s assume that you unde...",
+        "Based on: Topic: Misattributed. Discussed by: Steve Jobs Topic: 1990s. Discussed by: Steve Jobs Topic: Quotes. Discussed by: Steve Jobs, Albert Einstein..."
+      ],
+      "em_scores": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "f1_scores": [
+        0.15384615384615385,
+        0.0,
+        0.16666666666666669,
+        0.13793103448275862,
+        0.16666666666666669
+      ],
+      "retrieved_counts": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "multi_hop_success": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "aggregate": {
+    "Hopfield": {
+      "exact_match": 0.0,
+      "f1_score": 0.0,
+      "em_std": 0.0,
+      "f1_std": 0.0,
+      "avg_retrieved": 0.0,
+      "multi_hop_rate": 0.0,
+      "total_examples": 5
+    },
+    "SimpleDenseRAG": {
+      "exact_match": 0.0,
+      "f1_score": 0.11749084249084252,
+      "em_std": 0.0,
+      "f1_std": 0.03460714672214413,
+      "avg_retrieved": 10.0,
+      "multi_hop_rate": 1.0,
+      "total_examples": 5
+    },
+    "FiDRAG": {
+      "exact_match": 0.2,
+      "f1_score": 0.2,
+      "em_std": 0.4,
+      "f1_std": 0.4,
+      "avg_retrieved": 10.0,
+      "multi_hop_rate": 1.0,
+      "total_examples": 5
+    },
+    "DPR_RAG": {
+      "exact_match": 0.0,
+      "f1_score": 0.06559018595320353,
+      "em_std": 0.0,
+      "f1_std": 0.037033112859517624,
+      "avg_retrieved": 10.0,
+      "multi_hop_rate": 1.0,
+      "total_examples": 5
+    },
+    "IterativeRetrieval": {
+      "exact_match": 0.0,
+      "f1_score": 0.11749084249084252,
+      "em_std": 0.0,
+      "f1_std": 0.03460714672214413,
+      "avg_retrieved": 6.2,
+      "multi_hop_rate": 1.0,
+      "total_examples": 5
+    },
+    "GraphBased": {
+      "exact_match": 0.0,
+      "f1_score": 0.0,
+      "em_std": 0.0,
+      "f1_std": 0.0,
+      "avg_retrieved": 0.0,
+      "multi_hop_rate": 0.0,
+      "total_examples": 5
+    },
+    "Hybrid": {
+      "exact_match": 0.0,
+      "f1_score": 0.12502210433244917,
+      "em_std": 0.0,
+      "f1_std": 0.06339800000587546,
+      "avg_retrieved": 13.0,
+      "multi_hop_rate": 1.0,
+      "total_examples": 5
+    }
+  },
+  "baselines": {
+    "HGN": {
+      "em": 74.3,
+      "f1": 86.2,
+      "source": "Fang et al., EMNLP 2020"
+    },
+    "SAE": {
+      "em": 75.2,
+      "f1": 86.8,
+      "source": "Tu et al., ACL 2020"
+    },
+    "CogQA": {
+      "em": 68.5,
+      "f1": 81.7,
+      "source": "Ding et al., NeurIPS 2019"
+    },
+    "QGG": {
+      "em": 72.1,
+      "f1": 84.3,
+      "source": "Su et al., EMNLP 2020"
+    },
+    "MHQA-GRN": {
+      "em": 73.8,
+      "f1": 85.6,
+      "source": "Qiu et al., ACL 2020"
+    },
+    "GraphReasoner": {
+      "em": 71.4,
+      "f1": 83.9,
+      "source": "He et al., AAAI 2021"
+    },
+    "DFGN": {
+      "em": 73.1,
+      "f1": 84.9,
+      "source": "Xiao et al., EMNLP 2021"
+    },
+    "2HGN": {
+      "em": 74.8,
+      "f1": 86.5,
+      "source": "Jiang et al., ACL 2021"
+    },
+    "FiD": {
+      "em": 72.2,
+      "f1": 84.7,
+      "source": "Izacard et al., ICLR 2021"
+    },
+    "RAG-Token": {
+      "em": 70.1,
+      "f1": 82.5,
+      "source": "Lewis et al., NeurIPS 2020"
+    },
+    "RAG-Sequence": {
+      "em": 69.6,
+      "f1": 82.2,
+      "source": "Lewis et al., NeurIPS 2020"
+    },
+    "REALM": {
+      "em": 66.4,
+      "f1": 79.8,
+      "source": "Guu et al., ICLR 2020"
+    },
+    "DPR": {
+      "em": 65.2,
+      "f1": 78.3,
+      "source": "Karpukhin et al., EMNLP 2020"
+    },
+    "ORQA": {
+      "em": 64.3,
+      "f1": 77.5,
+      "source": "Lee et al., ICLR 2020"
+    },
+    "EMDR²": {
+      "em": 73.4,
+      "f1": 85.2,
+      "source": "Sachan et al., ACL 2021"
+    },
+    "Atlas": {
+      "em": 71.8,
+      "f1": 84.1,
+      "source": "Izacard et al., EMNLP 2022"
+    },
+    "Human": {
+      "em": 87.5,
+      "f1": 90.0,
+      "source": "Human Performance"
+    }
+  }
+}

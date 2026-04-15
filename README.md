@@ -33,6 +33,10 @@ Knowledge-grounded generation with repair:
 - **LLM Generation**: Generate answer with consistency guardrails
 - **Consistency Repair**: Verify claims against graph and repair contradictions
 
+## Documentation
+
+Long-form guides, evaluation notes, methodology, and paper drafts are in **[`docs/`](docs/)**. Retrieval metrics and tracked result JSON live under **`results/`** (start with `results/CANONICAL_RESULTS.md`).
+
 ## Installation
 
 ```bash
@@ -196,6 +200,8 @@ Deterministic_AI/
 ├── requirements.txt          # Dependencies
 ├── evaluate_hotpotqa.py      # Main evaluation script
 ├── README.md                 # This file
+├── QUICKSTART.md             # Quick start guide
+├── docs/                     # Guides, evaluation notes, paper drafts
 ├── src/
 │   ├── __init__.py
 │   ├── graph_encoder.py      # Algorithm 1: Graph-Hopfield Encoding

@@ -7,12 +7,12 @@
 When you run the evaluation, results are saved in **multiple formats**:
 
 #### A. **JSON Files** (Machine-Readable)
-- **Location**: `./results/retrieval_results_alpha_0.9.json`
+- **Location**: `../results/retrieval_results_alpha_0.9.json`
 - **Format**: Structured JSON with nested dictionaries
 - **Purpose**: For programmatic analysis, plotting, further processing
 
 #### B. **Markdown Files** (Human-Readable)
-- **Location**: `./results/CANONICAL_RESULTS.md`
+- **Location**: `../results/CANONICAL_RESULTS.md`
 - **Format**: Formatted tables and summaries
 - **Purpose**: Easy reading, documentation, paper inclusion
 
@@ -269,20 +269,20 @@ RAG Baselines:
 ## 📁 Output File Locations
 
 ### Current Evaluation (Running):
-- **Checkpoint**: `./results/retrieval_checkpoint_alpha_0.9.json`
+- **Checkpoint**: `../results/retrieval_checkpoint_alpha_0.9.json`
   - Saved every 100 examples
   - Contains partial results
   - Allows resuming if interrupted
 
-- **Final Results**: `./results/retrieval_results_alpha_0.9.json`
+- **Final Results**: `../results/retrieval_results_alpha_0.9.json`
   - Created when evaluation completes
   - Contains all 1000 examples
   - Complete metrics and detailed results
 
 ### Previous Results:
-- `./results/CANONICAL_RESULTS.md` - Human-readable summary
-- `./results/hopfield_vs_rag_comparison/` - Organized comparison files
-- `./results/multi_hop_comparison.json` - Multi-hop specific results
+- `../results/CANONICAL_RESULTS.md` - Human-readable summary
+- `../results/hopfield_vs_rag_comparison/` - Organized comparison files
+- `../results/multi_hop_comparison.json` - Multi-hop specific results
 
 ---
 

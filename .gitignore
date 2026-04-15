@@ -48,8 +48,7 @@ results/**
 *.h5
 *.ckpt
 
-# Checkpoints
-*_checkpoint_*.json
+# Checkpoints (exclude noisy run checkpoints; tracked retrieval checkpoint listed above)
 wikiquote_checkpoint_*.json
 hotpotqa_checkpoint_*.json
 
@@ -70,6 +69,12 @@ Thumbs.db
 *.bin
 *.safetensors
 
-# Keep important JSON files (results summaries)
+# Tracked JSON (exceptions after *.json rule)
 !baseline_comparison_report.json
 !scalability_analysis_report.json
+!results/finetuned_comparison.json
+!results/multi_hop_comparison.json
+!results/retrieval_results_alpha_0.9.json
+!results/retrieval_checkpoint_alpha_0.9.json
+!results/wikiquote_comprehensive_alpha_0.9_n500.json
+!results/wikiquote_graph.json

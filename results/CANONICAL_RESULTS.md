@@ -1,12 +1,12 @@
-# Canonical measured results
+# Canonical retrieval results
 
-Single place for **numeric results** saved in this repo. **Ground truth for runs is always the JSON** next to this file; this document is a human-readable mirror and scope note.
+Human-readable summary of **retrieval-only** measurements. Per-run ground truth is the JSON files in this folder.
 
 ---
 
-## 1. WikiQuote — Hopfield vs RAG **retrieval** (10 questions, α = 0.9)
+## 1. WikiQuote — Hopfield vs RAG retrieval (10 questions, α = 0.9)
 
-Summarized from the same retrieval comparison previously recorded in `FINAL_COMPARISON_RESULTS.md` / `MODEL_COMPARISON_SUMMARY.md` (no single side-by-side JSON for this row is checked in; re-run `test_retrieval_comparison.py` to reproduce).
+From the same retrieval comparison previously archived in the repo (re-run `test_retrieval_comparison.py` to reproduce; no single checked-in side-by-side JSON for this row).
 
 | Metric | Hopfield | RAG (SimpleDenseRAG & FiDRAG) |
 |--------|----------|-------------------------------|
@@ -18,40 +18,7 @@ Summarized from the same retrieval comparison previously recorded in `FINAL_COMP
 
 ---
 
-## 2. WikiQuote — **answer generation** (10 questions)
-
-Source: `finetuned_comparison.json` (`compare_with_finetuned_rag.py`).
-
-| Model | Exact match | Mean F1 | Avg retrieved | N |
-|-------|-------------|---------|---------------|---|
-| hopfield | 0.0 | 0.0 | 0.0 | 10 |
-| FineTuned_SimpleDenseRAG | 0.0 | 0.07992768725527347 | 10.0 | 10 |
-| Original_SimpleDenseRAG | 0.0 | 0.07992768725527347 | 10.0 | 10 |
-| FineTuned_FiDRAG | 0.0 | 0.07310022071128146 | 10.0 | 10 |
-
-Hopfield shows zeros in this artifact (no usable generation/retrieval counts in the saved run; same caveat as older reports: enable generation/API where applicable to compare answers fairly).
-
----
-
-## 3. Multi-hop **strategy** comparison (5 questions)
-
-Source: `multi_hop_comparison.json`.
-
-| Strategy | Exact match | Mean F1 | Avg retrieved | Multi-hop rate | N |
-|----------|-------------|---------|---------------|----------------|---|
-| FiDRAG | 0.2 | 0.2 | 10.0 | 1.0 | 5 |
-| Hybrid | 0.0 | 0.12502210433244917 | 13.0 | 1.0 | 5 |
-| SimpleDenseRAG | 0.0 | 0.11749084249084252 | 10.0 | 1.0 | 5 |
-| IterativeRetrieval | 0.0 | 0.11749084249084252 | 6.2 | 1.0 | 5 |
-| DPR_RAG | 0.0 | 0.06559018595320353 | 10.0 | 1.0 | 5 |
-| Hopfield | 0.0 | 0.0 | 0.0 | 0.0 | 5 |
-| GraphBased | 0.0 | 0.0 | 0.0 | 0.0 | 5 |
-
-Published HotpotQA-style **literature baselines** (for context only, not your runs) are in the `baselines` object inside `multi_hop_comparison.json`.
-
----
-
-## 4. HotpotQA-style — Hopfield **retrieval only** (200 examples)
+## 2. HotpotQA-style — Hopfield retrieval only (200 examples)
 
 Source: `retrieval_results_alpha_0.9.json` (aggregate `hopfield` block).
 
@@ -64,27 +31,29 @@ Source: `retrieval_results_alpha_0.9.json` (aggregate `hopfield` block).
 | Multi-hop success rate | 1.0 |
 | Avg retrieved | 42.53 |
 
-Per-example detail is in the same file under `detailed_results`.
+Per-example detail: `detailed_results` in the same file.
 
 ---
 
-## 5. Other JSON on disk
+## 3. Related JSON files (retrieval)
 
-| File | Note |
+| File | Role |
 |------|------|
-| `retrieval_checkpoint_alpha_0.9.json` | Checkpoint companion to retrieval run |
-| `wikiquote_graph.json` | Cached graph (large) |
-| `wikiquote_comprehensive_alpha_0.9_n500.json` | Partial / placeholder-style run (metrics near zero in saved file); do not treat as final n=500 |
+| `retrieval_results_alpha_0.9.json` | Full Hopfield retrieval run (200 examples) |
+| `retrieval_checkpoint_alpha_0.9.json` | Checkpoint companion |
+| `wikiquote_graph.json` | Cached WikiQuote graph (used for graph retrieval) |
+| `wikiquote_comprehensive_alpha_0.9_n500.json` | Partial run in saved form; not used as a final n=500 retrieval benchmark |
+
+Answer-generation or end-to-end QA tables (e.g. `finetuned_comparison.json`, `multi_hop_comparison.json`) are intentionally omitted here.
 
 ---
 
-## 6. Scripts (from prior docs)
+## 4. Scripts
 
-- Retrieval comparison (WikiQuote): `test_retrieval_comparison.py`
-- Finetuned answer comparison: `compare_with_finetuned_rag.py`
-- Multi-hop strategies: `compare_multi_hop_strategies.py`
-- Full comparison pipeline: `run_full_comparison.py`
+- WikiQuote Hopfield vs RAG retrieval: `test_retrieval_comparison.py`
+- Retrieval-only Hotpot-style evaluation: `evaluate_retrieval_only.py`
+- Full comparison pipeline (may write additional artifacts): `run_full_comparison.py`
 
 ---
 
-*Replace this file after each major evaluation batch; keep JSON as the reproducible record.*
+*Update this file when you complete a new retrieval evaluation batch.*
