@@ -60,6 +60,9 @@ logs/
 .DS_Store
 Thumbs.db
 
+# Local duplicate PDFs / exports
+* (1).pdf
+
 # Temporary files
 *.tmp
 *.temp
